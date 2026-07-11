@@ -22,7 +22,7 @@ export function Hero() {
         className="absolute inset-0 bg-gradient-to-r from-background/90 to-transparent"
       />
 
-      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col justify-center px-4 py-20 pb-0 sm:px-6">
+      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-15rem)] md:min-h-[calc(100dvh-4rem)] max-w-6xl flex-col justify-center px-4 py-20 pb-0 sm:px-6">
         <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary">
           <Droplets className="size-4" />
           Samouslužna autopraonica
