@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   title: 'Kako do nas',
   description:
     'Lokacija, radno vrijeme i navigacija do samouslužne autopraonice Zona Car Wash u Gradačcu.',
+  openGraph: {
+    title: 'Kako do nas | Zona Car Wash Gradačac',
+    description: 'Lokacija, radno vrijeme i navigacija do samouslužne autopraonice u Gradačcu, industrijska zona.',
+  },
 }
 
 const MAPS_URL = 'https://maps.app.goo.gl/X25isoMTMhge2ise8'

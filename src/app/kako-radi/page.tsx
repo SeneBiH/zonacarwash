@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: 'Kako radi',
   description:
     'Vodič kroz samouslužno pranje u Zona Car Wash Gradačac – 6 jednostavnih koraka uz savjete za najbolji rezultat.',
+  openGraph: {
+    title: 'Kako radi | Zona Car Wash Gradačac',
+    description: 'Vodič kroz samouslužno pranje u 6 jednostavnih koraka uz savjete za najbolji rezultat.',
+  },
 }
 
 const STEPS = [

@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   title: 'Cijene',
   description:
     'Cijena po 100 sekundi, dostupni programi i načini plaćanja u samouslužnoj autopraonici Zona Car Wash Gradačac.',
+  openGraph: {
+    title: 'Cijene | Zona Car Wash Gradačac',
+    description: 'Cijena po 100 sekundi, dostupni programi i načini plaćanja. Samouslužna autopraonica u Gradačcu.',
+  },
 }
 
 const PAYMENTS = [

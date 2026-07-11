@@ -17,6 +17,10 @@ export const metadata: Metadata = {
   title: 'Kontakt',
   description:
     'Kontaktiraj Zona Car Wash Gradačac – telefon, email, društvene mreže i najčešća pitanja.',
+  openGraph: {
+    title: 'Kontakt | Zona Car Wash Gradačac',
+    description: 'Kontaktiraj nas – email, društvene mreže i najčešća pitanja.',
+  },
 }
 
 const FAQ = [
