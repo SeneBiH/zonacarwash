@@ -21,7 +21,7 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
 
   return createPortal(
     <div
-      className="fixed left-0 right-0 top-16 z-[9999] rounded-b-2xl shadow-lg md:hidden"
+      className="fixed left-0 right-0 top-16 bottom-0 z-[9999] md:hidden"
       style={{ backgroundColor: '#2b2e33' }}
     >
       <nav

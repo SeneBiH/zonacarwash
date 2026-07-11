@@ -2,6 +2,7 @@ import {
   Droplets,
   SprayCan,
   Sparkles,
+  Wind,
   Brush,
   Car,
   Clock,
@@ -40,6 +41,11 @@ export const PROGRAMS: Program[] = [
     icon: Droplets,
     name: 'Ispiranje',
     description: 'Osmozna voda – završno ispiranje bez tragova i mrlja.',
+  },
+  {
+    icon: Wind,
+    name: 'Usisavanje',
+    description: 'Snažan usisivač za unutrašnjost, tepihe i sjedišta.',
   },
 ]
 
