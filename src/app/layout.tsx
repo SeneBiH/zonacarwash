@@ -11,19 +11,23 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 export const metadata: Metadata = {
   metadataBase: new URL('https://zonacarwash.ba'),
   title: {
-    default: 'Zona Car Wash – Samouslužna autopraonica',
-    template: '%s | Zona Car Wash',
+    default: 'Zona Car Wash – Samouslužna autopraonica Gradačac',
+    template: '%s | Zona Car Wash Gradačac',
   },
   description:
-    'Zona Car Wash – moderna samouslužna autopraonica. Operi auto brzo, kvalitetno i po pristupačnoj cijeni. Otvoreno 24/7.',
+    'Zona Car Wash – samouslužna autopraonica u Gradačcu, industrijska zona. Operi auto brzo, kvalitetno i po pristupačnoj cijeni. Otvoreno 24/7.',
   keywords: [
-    'autopraonica',
-    'samouslužna praonica',
-    'car wash',
-    'pranje auta',
+    'autopraonica Gradačac',
+    'samouslužna praonica Gradačac',
+    'car wash Gradačac',
+    'pranje auta Gradačac',
     'Zona Car Wash',
     'samouslužna autopraonica',
+    'autopraonica industrijska zona',
     '24/7 autopraonica',
+    'autopraonica',
+    'pranje auta',
+    'samouslužna praonica',
   ],
   robots: {
     index: true,
@@ -37,23 +41,23 @@ export const metadata: Metadata = {
     locale: 'bs_BA',
     url: 'https://zonacarwash.ba',
     siteName: 'Zona Car Wash',
-    title: 'Zona Car Wash – Samouslužna autopraonica',
+    title: 'Zona Car Wash – Samouslužna autopraonica Gradačac',
     description:
-      'Moderna samouslužna autopraonica. Operi auto brzo, kvalitetno i po pristupačnoj cijeni. Otvoreno 24/7.',
+      'Samouslužna autopraonica u Gradačcu, industrijska zona. Otvoreno 24/7. Operi auto brzo i kvalitetno.',
     images: [
       {
         url: '/carwash-exterior.jpg',
         width: 1672,
         height: 941,
-        alt: 'Zona Car Wash – samouslužna autopraonica',
+        alt: 'Zona Car Wash – samouslužna autopraonica Gradačac',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Zona Car Wash – Samouslužna autopraonica',
+    title: 'Zona Car Wash – Samouslužna autopraonica Gradačac',
     description:
-      'Moderna samouslužna autopraonica. Otvoreno 24/7.',
+      'Samouslužna autopraonica u Gradačcu. Otvoreno 24/7.',
     images: ['/carwash-exterior.jpg'],
   },
   icons: {
@@ -94,16 +98,27 @@ export default function RootLayout({
               '@type': 'LocalBusiness',
               '@id': 'https://zonacarwash.ba',
               name: 'Zona Car Wash',
-              description: 'Moderna samouslužna autopraonica. Otvoreno 24/7.',
+              alternateName: 'Zona Car Wash Gradačac',
+              description: 'Samouslužna autopraonica u Gradačcu, industrijska zona. Otvoreno 24/7. Aktivna pjena, šampon, vosak i osmozna voda.',
               url: 'https://zonacarwash.ba',
               telephone: '+38762411478',
               email: 'info@zonacarwash.ba',
               address: {
                 '@type': 'PostalAddress',
-                streetAddress: 'Sarajevska bb',
+                streetAddress: 'Industrijska zona, Sarajevska bb',
                 addressLocality: 'Gradačac',
                 postalCode: '76250',
+                addressRegion: 'Tuzlanski kanton',
                 addressCountry: 'BA',
+              },
+              geo: {
+                '@type': 'GeoCoordinates',
+                latitude: 44.8817,
+                longitude: 18.4272,
+              },
+              areaServed: {
+                '@type': 'City',
+                name: 'Gradačac',
               },
               openingHoursSpecification: {
                 '@type': 'OpeningHoursSpecification',
@@ -116,6 +131,8 @@ export default function RootLayout({
               },
               image: 'https://zonacarwash.ba/carwash-exterior.jpg',
               priceRange: '1 KM / 100 sekundi',
+              currenciesAccepted: 'BAM',
+              paymentAccepted: 'Kovanice',
               sameAs: [
                 'https://instagram.com/zonacarwash.ba',
                 'https://facebook.com/share/1BR8LqKD8R/?mibextid=wwXlfr',

@@ -2,12 +2,10 @@ import {
   Droplets,
   SprayCan,
   Sparkles,
-  Wind,
-  Waves,
   Brush,
-  CircleDot,
   Car,
   Clock,
+  Waves,
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
@@ -30,28 +28,18 @@ export const PROGRAMS: Program[] = [
   {
     icon: Waves,
     name: 'Pranje šamponom',
-    description: 'Pjenasta četka sa šamponom za nježno i temeljito pranje.',
+    description: 'Mikroprah sa toplom vodom za nježno i temeljito pranje.',
     popular: true,
   },
   {
-    icon: Droplets,
-    name: 'Ispiranje pod pritiskom',
-    description: 'Snažan mlaz vode koji uklanja pjenu i zaostalu prljavštinu.',
-  },
-  {
     icon: Sparkles,
-    name: 'Vosak i sjaj',
-    description: 'Zaštitni vosak koji daje sjaj i štiti lak od vremenskih uvjeta.',
+    name: 'Vosak',
+    description: 'Visoki sjaj i zaštita boje – čuva lak od vremenskih uvjeta.',
   },
   {
-    icon: CircleDot,
-    name: 'Osmoza / demineralizovana voda',
-    description: 'Završno ispiranje bez tragova i mrlja – auto se suši bez fleka.',
-  },
-  {
-    icon: Wind,
-    name: 'Usisavanje',
-    description: 'Snažan usisivač za unutrašnjost, tepihe i sjedišta.',
+    icon: Droplets,
+    name: 'Ispiranje',
+    description: 'Osmozna voda – završno ispiranje bez tragova i mrlja.',
   },
 ]
 
@@ -72,7 +60,7 @@ export const FEATURES: Feature[] = [
     icon: Sparkles,
     title: 'Profesionalna oprema',
     description:
-      'Kvalitetni uređaji, provjereni preparati i osmoza voda za savršen rezultat bez tragova.',
+      'Kvalitetni uređaji, provjereni preparati i osmozna voda za savršen rezultat bez tragova.',
   },
   {
     icon: Clock,
@@ -106,8 +94,8 @@ export const REVIEWS: Review[] = [
     text: 'Super brzo i jeftino. Volim što mogu doći navečer poslije posla. Preporučujem svima.',
   },
   {
-    name: 'John D.',
+    name: 'Ivan K.',
     rating: 5,
-    text: 'Osmoza voda je game changer – nema više mrlja na laku. Uredno i profesionalno.',
+    text: 'Osmozna voda je top – nema više mrlja na laku. Uredno i profesionalno.',
   },
 ]

@@ -15,7 +15,7 @@ import { CtaBanner } from '@/components/cta-banner'
 export const metadata: Metadata = {
   title: 'Kako radi',
   description:
-    'Vodič kroz samouslužno pranje u 6 jednostavnih koraka, uz savjete za najbolji rezultat.',
+    'Vodič kroz samouslužno pranje u Zona Car Wash Gradačac – 6 jednostavnih koraka uz savjete za najbolji rezultat.',
 }
 
 const STEPS = [
@@ -41,20 +41,20 @@ const STEPS = [
   },
   {
     icon: Droplets,
-    title: 'Isperi pod pritiskom',
-    text: 'Snažnim mlazom vode ukloni svu pjenu i zaostalu prljavštinu s karoserije.',
+    title: 'Ispiranje osmoznom vodom',
+    text: 'Osmozna voda za završno ispiranje – auto se suši bez tragova i mrlja.',
   },
   {
     icon: Sparkles,
-    title: 'Vosak i osmoza',
-    text: 'Nanesi vosak za sjaj, a završi osmozom vodom da se auto osuši bez tragova.',
+    title: 'Vosak',
+    text: 'Nanesi vosak za visoki sjaj i zaštitu boje od vremenskih uvjeta.',
   },
 ]
 
 const TIPS = [
   'Prvo počni s aktivnom pjenom da omekšaš prljavštinu – nikad ne peri suho.',
   'Peri odozgo prema dole kako prljavština ne bi curila na već oprane dijelove.',
-  'Za završetak uvijek koristi osmozu vodu – sprječava mrlje od kapljica.',
+  'Za završetak uvijek koristi osmoznu vodu – sprječava mrlje od kapljica.',
   'Ne peri auto na direktnom suncu ako je karoserija jako zagrijana.',
 ]
 
@@ -103,10 +103,9 @@ export default function KakoRadiPage() {
           <ol className="mx-auto mt-10 flex max-w-3xl flex-col gap-3">
             {[
               'Aktivna pjena – omekšava prljavštinu',
-              'Pranje šamponom – temeljito čišćenje',
-              'Ispiranje pod pritiskom – uklanjanje pjene',
-              'Vosak i sjaj – zaštita laka',
-              'Osmoza voda – sušenje bez tragova',
+              'Pranje šamponom – mikroprah sa toplom vodom',
+              'Ispiranje – osmozna voda bez tragova',
+              'Vosak – visoki sjaj i zaštita boje',
             ].map((item, i) => (
               <li
                 key={item}

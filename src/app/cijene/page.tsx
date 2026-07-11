@@ -8,7 +8,7 @@ import { PROGRAMS, PRICE_PER_MINUTE, PRICE_UNIT } from '@/lib/data'
 export const metadata: Metadata = {
   title: 'Cijene',
   description:
-    'Cijena po minuti, dostupni programi i načini plaćanja u samouslužnoj autopraonici Zona Car Wash.',
+    'Cijena po 100 sekundi, dostupni programi i načini plaćanja u samouslužnoj autopraonici Zona Car Wash Gradačac.',
 }
 
 const PAYMENTS = [
@@ -56,7 +56,7 @@ export default function CijenePage() {
             description="Kombinuj programe kako želiš – sve po istoj cijeni."
           />
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2">
             {PROGRAMS.map(({ icon: Icon, name, description, popular }) => (
               <div
                 key={name}

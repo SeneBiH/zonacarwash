@@ -61,7 +61,7 @@ export function Hero() {
         <dl className="mt-14 grid max-w-lg grid-cols-3 gap-4">
           {[
             { icon: Clock, value: '24/7', label: 'Otvoreno' },
-            { icon: Droplets, value: '6+', label: 'Programa' },
+            { icon: Droplets, value: '4', label: 'Programa' },
             { icon: Sparkles, value: '1 KM', label: '100 sekundi' },
           ].map(({ icon: Icon, value, label }) => (
             <div key={label} className="flex flex-col items-center gap-1 text-center">

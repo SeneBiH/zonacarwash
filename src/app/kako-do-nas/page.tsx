@@ -10,7 +10,7 @@ import { CONTACT } from '@/lib/nav'
 export const metadata: Metadata = {
   title: 'Kako do nas',
   description:
-    'Lokacija, radno vrijeme i navigacija do samouslužne autopraonice Zona Car Wash.',
+    'Lokacija, radno vrijeme i navigacija do samouslužne autopraonice Zona Car Wash u Gradačcu.',
 }
 
 const MAPS_URL = 'https://maps.app.goo.gl/X25isoMTMhge2ise8'
@@ -22,7 +22,7 @@ export default function KakoDoNasPage() {
       <PageHero
         eyebrow="Kako do nas"
         title="Lako nas pronađeš"
-        description="Nalazimo se na pristupačnoj lokaciji s dovoljno prostora. Evo kako do nas i kada smo otvoreni."
+        description="Nalazimo se u industrijskoj zoni u Gradačcu s dovoljno prostora. Evo kako do nas i kada smo otvoreni."
       />
 
       <section className="px-4 py-16 sm:px-6 md:py-24">

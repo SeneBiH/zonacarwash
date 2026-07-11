@@ -11,8 +11,8 @@ export function SiteFooter() {
         <div className="md:col-span-1">
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-secondary-foreground/70">
-            Samouslužna autopraonica. Operi svoj auto brzo, kvalitetno i po
-            pristupačnoj cijeni – kad god ti odgovara.
+            Samouslužna autopraonica u Gradačcu, industrijska zona. Operi svoj auto brzo, kvalitetno i po
+            pristupačnoj cijeni – kad god ti odgovara. Otvoreno 24/7.
           </p>
           <div className="mt-5 flex items-center gap-3">
             <Link

@@ -11,7 +11,7 @@ export const CONTACT = {
   phoneHref: 'tel:+38762411478',
   email: 'info@zonacarwash.ba',
   emailHref: 'mailto:info@zonacarwash.ba',
-  address: 'Sarajevska bb, 76250 Gradačac',
+  address: 'Industrijska zona, Sarajevska bb, 76250 Gradačac',
   hours: '00–24h, svaki dan',
   instagram: 'https://instagram.com/zonacarwash.ba',
   facebook: 'https://facebook.com/share/1BR8LqKD8R/?mibextid=wwXlfr',

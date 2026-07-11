@@ -16,7 +16,7 @@ import { CONTACT } from '@/lib/nav'
 export const metadata: Metadata = {
   title: 'Kontakt',
   description:
-    'Kontaktiraj Zona Car Wash – telefon, email, društvene mreže i najčešća pitanja.',
+    'Kontaktiraj Zona Car Wash Gradačac – telefon, email, društvene mreže i najčešća pitanja.',
 }
 
 const FAQ = [
@@ -38,7 +38,7 @@ const FAQ = [
   },
   {
     q: 'Da li je voda bezbjedna za lak?',
-    a: 'Da. Koristimo provjerene preparate i osmozu vodu koja ne ostavlja tragove ni mrlje na laku.',
+    a: 'Da. Koristimo provjerene preparate i osmoznu vodu koja ne ostavlja tragove ni mrlje na laku.',
   },
 ]
 
