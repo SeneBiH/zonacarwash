@@ -22,7 +22,7 @@ export function Hero() {
         className="absolute inset-0 bg-gradient-to-r from-background/90 to-transparent"
       />
 
-      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col justify-center px-4 py-20 sm:px-6">
+      <div className="relative z-10 mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col justify-center px-4 py-20 pb-0 sm:px-6">
         <span className="inline-flex w-fit items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-primary">
           <Droplets className="size-4" />
           Samouslužna autopraonica
@@ -58,13 +58,13 @@ export function Hero() {
           </Button>
         </div>
 
-        <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6">
+        <dl className="mt-14 grid max-w-lg grid-cols-3 gap-4">
           {[
             { icon: Clock, value: '24/7', label: 'Otvoreno' },
             { icon: Droplets, value: '6+', label: 'Programa' },
             { icon: Sparkles, value: '1 KM', label: '100 sekundi' },
           ].map(({ icon: Icon, value, label }) => (
-            <div key={label} className="flex flex-col gap-1">
+            <div key={label} className="flex flex-col items-center gap-1 text-center">
               <Icon className="size-5 text-primary" />
               <dd className="text-2xl font-extrabold tracking-tight sm:text-3xl">
                 {value}
