@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { Mail, MapPin, Phone } from 'lucide-react'
+import { Mail, MapPin } from 'lucide-react'
 import { FacebookIcon, InstagramIcon } from '@/components/social-icons'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
@@ -43,7 +43,6 @@ const FAQ = [
 ]
 
 const CONTACT_CARDS = [
-  { icon: Phone, label: 'Telefon', value: CONTACT.phone, href: CONTACT.phoneHref },
   { icon: Mail, label: 'Email', value: CONTACT.email, href: CONTACT.emailHref },
   { icon: MapPin, label: 'Adresa', value: CONTACT.address, href: '/kako-do-nas' },
 ]

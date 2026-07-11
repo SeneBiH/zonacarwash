@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
-import { Clock, MapPin, Navigation, Phone } from 'lucide-react'
+import { Clock, MapPin, Navigation } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { Button } from '@/components/ui/button'
@@ -57,21 +57,6 @@ export default function KakoDoNasPage() {
               </div>
               <p className="mt-3 font-semibold text-primary">Otvoreno 24/7</p>
               <p className="text-sm text-muted-foreground">{CONTACT.hours}</p>
-            </div>
-
-            <div className="rounded-2xl border border-border bg-card p-6">
-              <div className="flex items-center gap-3">
-                <span className="grid size-11 place-items-center rounded-xl bg-primary/10 text-primary">
-                  <Phone className="size-6" />
-                </span>
-                <h3 className="text-lg font-bold">Telefon</h3>
-              </div>
-              <Link
-                href={CONTACT.phoneHref}
-                className="mt-3 inline-block text-muted-foreground transition-colors hover:text-primary"
-              >
-                {CONTACT.phone}
-              </Link>
             </div>
 
             <Button size="lg" className="mt-2 font-semibold" render={

@@ -1,7 +1,6 @@
 import Link from 'next/link'
-import { MapPin, Phone } from 'lucide-react'
+import { MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { CONTACT } from '@/lib/nav'
 
 export function CtaBanner() {
   return (
@@ -23,21 +22,10 @@ export function CtaBanner() {
             Dođi u Zona Car Wash i vrati sjaj svom autu za par minuta. Otvoreno
             24 sata, svaki dan.
           </p>
-          <div className="relative flex flex-col gap-3 sm:flex-row">
-            <Button size="lg" className="font-semibold" render={<Link href="/kako-do-nas" />}>
-              <MapPin className="size-4" />
-              Kako do nas
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-secondary-foreground/25 bg-transparent font-semibold text-secondary-foreground hover:bg-secondary-foreground/10 hover:text-secondary-foreground"
-              render={<Link href={CONTACT.phoneHref} />}
-            >
-              <Phone className="size-4" />
-              {CONTACT.phone}
-            </Button>
-          </div>
+          <Button size="lg" className="relative font-semibold" render={<Link href="/kako-do-nas" />}>
+            <MapPin className="size-4" />
+            Kako do nas
+          </Button>
         </div>
       </div>
     </section>

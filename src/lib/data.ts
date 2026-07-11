@@ -100,8 +100,8 @@ export const REVIEWS: Review[] = [
     text: 'Super brzo i jeftino. Volim što mogu doći navečer poslije posla. Preporučujem svima.',
   },
   {
-    name: 'Ivan K.',
+    name: 'Mirza M.',
     rating: 5,
-    text: 'Osmozna voda je top – nema više mrlja na laku. Uredno i profesionalno.',
+    text: 'Vidi se da se vodi računa o kvaliteti. Sve radi besprijekorno, oprema je uredna, a rezultat pranja odličan. Svaka preporuka!',
   },
 ]

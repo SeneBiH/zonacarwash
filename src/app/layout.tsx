@@ -101,7 +101,6 @@ export default function RootLayout({
               alternateName: 'Zona Car Wash Gradačac',
               description: 'Samouslužna autopraonica u Gradačcu, industrijska zona. Otvoreno 24/7. Aktivna pjena, šampon, vosak i osmozna voda.',
               url: 'https://zonacarwash.ba',
-              telephone: '+38762411478',
               email: 'info@zonacarwash.ba',
               address: {
                 '@type': 'PostalAddress',

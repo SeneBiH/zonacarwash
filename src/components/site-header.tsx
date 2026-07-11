@@ -4,11 +4,11 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Menu, Phone, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { Logo } from '@/components/logo'
 import { ThemeToggle } from '@/components/theme-toggle'
 import { Button } from '@/components/ui/button'
-import { NAV_LINKS, CONTACT } from '@/lib/nav'
+import { NAV_LINKS } from '@/lib/nav'
 import { cn } from '@/lib/utils'
 
 function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
@@ -46,14 +46,6 @@ function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
             </Link>
           )
         })}
-        <Button
-          size="lg"
-          className="mt-4 font-semibold"
-          render={<Link href={CONTACT.phoneHref} onClick={onClose} />}
-        >
-          <Phone className="size-4" />
-          {CONTACT.phone}
-        </Button>
       </nav>
     </div>,
     document.body
@@ -117,14 +109,6 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-1.5">
             <ThemeToggle />
-            <Button
-              size="sm"
-              className="hidden font-semibold sm:inline-flex"
-              render={<Link href={CONTACT.phoneHref} />}
-            >
-              <Phone className="size-4" />
-              Nazovi
-            </Button>
             <Button
               variant="ghost"
               size="icon"

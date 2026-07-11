@@ -7,8 +7,6 @@ export const NAV_LINKS = [
 ] as const
 
 export const CONTACT = {
-  phone: '+387 62 411 478',
-  phoneHref: 'tel:+38762411478',
   email: 'info@zonacarwash.ba',
   emailHref: 'mailto:info@zonacarwash.ba',
   address: 'Industrijska zona, Sarajevska bb, 76250 Gradačac',

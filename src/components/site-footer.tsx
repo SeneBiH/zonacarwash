@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Clock, Mail, MapPin, Phone } from 'lucide-react'
+import { Clock, Mail, MapPin } from 'lucide-react'
 import { FacebookIcon, InstagramIcon } from '@/components/social-icons'
 import { Logo } from '@/components/logo'
 import { NAV_LINKS, CONTACT } from '@/lib/nav'
@@ -55,12 +55,6 @@ export function SiteFooter() {
             Kontakt
           </h3>
           <ul className="mt-4 space-y-3 text-sm text-secondary-foreground/70">
-            <li>
-              <Link href={CONTACT.phoneHref} className="flex items-center gap-2.5 hover:text-secondary-foreground">
-                <Phone className="size-4 shrink-0 text-primary" />
-                {CONTACT.phone}
-              </Link>
-            </li>
             <li>
               <Link href={CONTACT.emailHref} className="flex items-center gap-2.5 hover:text-secondary-foreground">
                 <Mail className="size-4 shrink-0 text-primary" />
