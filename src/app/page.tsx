@@ -1,9 +1,17 @@
-import styles from "./page.module.scss";
+import { Hero } from '@/components/home/hero'
+import { Features } from '@/components/home/features'
+import { ProgramsPreview } from '@/components/home/programs-preview'
+import { Reviews } from '@/components/home/reviews'
+import { CtaBanner } from '@/components/cta-banner'
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <main className={styles.main}>
-      <h1>Uskoro</h1>
-    </main>
-  );
+    <>
+      <Hero />
+      <Features />
+      <ProgramsPreview />
+      <Reviews />
+      <CtaBanner />
+    </>
+  )
 }
