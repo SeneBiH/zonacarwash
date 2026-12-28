@@ -1,32 +1,39 @@
-import { SectionHeading } from '@/components/section-heading'
-import { FEATURES } from '@/lib/data'
+import { COINS } from '@/lib/data'
+
+const FACTS = [
+  { label: 'Boksova', value: '3' },
+  { label: 'Usisivača', value: '2' },
+  { label: 'Cijena', value: '1 KM = 100 sekundi' },
+  { label: 'Kovanice', value: COINS },
+]
 
 export function Features() {
   return (
     <section className="px-4 py-16 sm:px-6 md:py-24">
-      <div className="mx-auto max-w-6xl">
-        <SectionHeading
-          eyebrow="Zašto Zona"
-          title="Zašto baš kod nas?"
-          description="Sve što ti treba za čist auto, na jednom mjestu – bez čekanja i bez komplikacija."
-        />
+      <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <h2 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Praonica u industrijskoj zoni
+          </h2>
+          <div className="mt-5 space-y-4 text-pretty leading-relaxed text-muted-foreground sm:text-lg">
+            <p>
+              Tri boksa sa istom opremom: aktivna pjena, šampon, osmozna voda i vosak. Ne trebaš
+              termin. Uvezeš auto u slobodan boks, ubaciš kovanice i pereš.
+            </p>
+            <p>
+              Vodu za šampon grije toplotna pumpa, a zimi je u boksovima uključeno podno grijanje.
+            </p>
+          </div>
+        </div>
 
-        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {FEATURES.map(({ icon: Icon, title, description }) => (
-            <div
-              key={title}
-              className="group rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
-            >
-              <div className="grid size-12 place-items-center rounded-xl bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                <Icon className="size-6" />
-              </div>
-              <h3 className="mt-5 text-lg font-bold">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                {description}
-              </p>
+        <dl className="divide-y divide-border self-start border-y border-border">
+          {FACTS.map(({ label, value }) => (
+            <div key={label} className="flex items-baseline justify-between gap-6 py-4">
+              <dt className="text-muted-foreground">{label}</dt>
+              <dd className="text-right font-semibold">{value}</dd>
             </div>
           ))}
-        </div>
+        </dl>
       </div>
     </section>
   )

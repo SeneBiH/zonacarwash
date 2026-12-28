@@ -11,8 +11,7 @@ export function SiteFooter() {
         <div className="md:col-span-1">
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-secondary-foreground/70">
-            Samouslužna autopraonica u Gradačcu, industrijska zona. Operi svoj auto brzo, kvalitetno i po
-            pristupačnoj cijeni – kad god ti odgovara. Otvoreno 24/7.
+            Samouslužna autopraonica u industrijskoj zoni u Gradačcu. Tri boksa, otvoreno 0 do 24h.
           </p>
           <div className="mt-5 flex items-center gap-3">
             <Link
@@ -85,7 +84,6 @@ export function SiteFooter() {
       <div className="border-t border-secondary-foreground/10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-secondary-foreground/60 sm:flex-row sm:px-6">
           <p>© {new Date().getFullYear()} Zona Car Wash. Sva prava zadržana.</p>
-          <p>Napravljeno s pažnjom za vaš auto.</p>
         </div>
       </div>
     </footer>

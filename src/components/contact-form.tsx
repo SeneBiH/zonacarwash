@@ -53,7 +53,7 @@ export function ContactForm() {
         </span>
         <h3 className="text-xl font-bold">Poruka poslana!</h3>
         <p className="max-w-sm text-muted-foreground">
-          Hvala na poruci. Javit ćemo ti se u najkraćem mogućem roku.
+          Hvala na poruci. Odgovorit ćemo ti na email.
         </p>
         <Button variant="outline" onClick={() => setSent(false)}>
           Pošalji novu poruku
@@ -72,7 +72,7 @@ export function ContactForm() {
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="flex flex-col gap-2">
           <Label htmlFor="name">Ime i prezime</Label>
-          <Input id="name" name="name" placeholder="Vaše ime" required />
+          <Input id="name" name="name" placeholder="Ime" required />
         </div>
         <div className="flex flex-col gap-2">
           <Label htmlFor="phone">Telefon</Label>
@@ -91,7 +91,7 @@ export function ContactForm() {
           id="email"
           name="email"
           type="email"
-          placeholder="vas@email.com"
+          placeholder="ime@email.com"
           required
         />
       </div>
@@ -101,7 +101,7 @@ export function ContactForm() {
         <Textarea
           id="message"
           name="message"
-          placeholder="Kako vam možemo pomoći?"
+          placeholder="Napiši poruku"
           rows={5}
           required
         />

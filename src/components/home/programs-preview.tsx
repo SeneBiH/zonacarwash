@@ -27,15 +27,12 @@ export function ProgramsPreview() {
         </div>
 
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary">
-            Programi
-          </span>
-          <h2 className="mt-4 text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Sve što ti treba za čist auto
+          <h2 className="text-balance text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Programi u svakom boksu
           </h2>
           <p className="mt-3 text-pretty leading-relaxed text-muted-foreground">
-            Biraj između više programa i plaćaj samo vrijeme koje koristiš.
-            Jednostavno, brzo i pošteno.
+            Plaćaš vrijeme, ne program. Za 1 KM dobiješ 100 sekundi i mijenjaš
+            programe kad hoćeš.
           </p>
 
           <ul className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -50,7 +47,7 @@ export function ProgramsPreview() {
           </ul>
 
           <Button size="lg" className="mt-8 font-semibold" render={<Link href="/cijene" />}>
-            Pogledaj sve cijene
+            Cijene i usisivači
             <ArrowRight className="size-4" />
           </Button>
         </div>

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import Link from 'next/link'
 import { Clock, MapPin, Navigation } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
@@ -31,9 +30,8 @@ export default function KakoDoNasPage() {
   return (
     <>
       <PageHero
-        eyebrow="Kako do nas"
-        title="Lako nas pronađeš"
-        description="Nalazimo se u industrijskoj zoni u Gradačcu s dovoljno prostora. Evo kako do nas i kada smo otvoreni."
+        title="Kako do nas"
+        description="Sarajevska ulica, industrijska zona u Gradačcu. Otvoreno 0 do 24h, svaki dan."
       />
 
       <section className="px-4 py-16 sm:px-6 md:py-24">
@@ -87,9 +85,7 @@ export default function KakoDoNasPage() {
       <section className="bg-muted/40 px-4 py-16 sm:px-6 md:py-24">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
-            eyebrow="Prepoznaj nas"
-            title="Ovako izgleda naša praonica"
-            description="Da nas lakše prepoznaš kada dođeš."
+            title="Ovako izgledamo"
           />
           <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
             <video

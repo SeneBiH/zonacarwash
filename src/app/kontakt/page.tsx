@@ -12,25 +12,26 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion'
 import { CONTACT } from '@/lib/nav'
+import { COINS } from '@/lib/data'
 
 export const metadata: Metadata = {
   title: 'Kontakt',
   description:
-    'Kontaktiraj Zona Car Wash Gradačac – telefon, email, društvene mreže i najčešća pitanja.',
+    'Kontakt autopraonice Zona Car Wash Gradačac: email, društvene mreže i česta pitanja.',
   openGraph: {
     title: 'Kontakt | Zona Car Wash Gradačac',
-    description: 'Kontaktiraj nas – email, društvene mreže i najčešća pitanja.',
+    description: 'Email, društvene mreže i česta pitanja.',
   },
 }
 
 const FAQ = [
   {
     q: 'Trebam li rezervisati termin?',
-    a: 'Ne. Zona Car Wash je samouslužna praonica otvorena 24/7 – dođi kad god ti odgovara, bez najave.',
+    a: 'Ne. Otvoreni smo 0 do 24h, svaki dan. Uvezi auto u slobodan boks.',
   },
   {
     q: 'Kako se plaća pranje?',
-    a: 'Automat prima kovanice.',
+    a: `Kovanicama, u aparatu u boksu. Prima ${COINS}.`,
   },
   {
     q: 'Koliko traje jedno pranje?',
@@ -38,11 +39,15 @@ const FAQ = [
   },
   {
     q: 'Mogu li oprati i unutrašnjost?',
-    a: 'Da, na raspolaganju su snažni usisivači za unutrašnjost, tepihe i sjedišta.',
+    a: 'Da, imamo dva usisivača. 1 KM je 5 minuta, a 2 KM 10 minuta.',
   },
   {
-    q: 'Da li je voda bezbjedna za lak?',
-    a: 'Da. Koristimo provjerene preparate i osmoznu vodu koja ne ostavlja tragove ni mrlje na laku.',
+    q: 'Ostaju li mrlje od vode?',
+    a: 'Za završno ispiranje je osmozna voda, koja ne ostavlja mrlje kad se auto osuši.',
+  },
+  {
+    q: 'Može li se prati zimi?',
+    a: 'Da. Voda za šampon je topla, a u boksovima je podno grijanje.',
   },
 ]
 
@@ -72,9 +77,8 @@ export default function KontaktPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <PageHero
-        eyebrow="Kontakt"
-        title="Javi nam se"
-        description="Imaš pitanje ili prijedlog? Tu smo za tebe. Pošalji poruku ili nas kontaktiraj direktno."
+        title="Kontakt"
+        description="Imaš pitanje ili prijedlog? Pošalji poruku ili piši na email."
       />
 
       <section className="px-4 py-16 sm:px-6 md:py-24">
@@ -128,9 +132,7 @@ export default function KontaktPage() {
       <section className="bg-muted/40 px-4 py-16 sm:px-6 md:py-24">
         <div className="mx-auto max-w-3xl">
           <SectionHeading
-            eyebrow="FAQ"
             title="Česta pitanja"
-            description="Odgovori na najčešća pitanja naših korisnika."
           />
           <Accordion className="mt-10 rounded-2xl border border-border bg-card px-5">
             {FAQ.map((item, i) => (

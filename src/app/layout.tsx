@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: '%s | Zona Car Wash Gradačac',
   },
   description:
-    'Zona Car Wash – samouslužna autopraonica u Gradačcu, industrijska zona. Operi auto brzo, kvalitetno i po pristupačnoj cijeni. Otvoreno 24/7.',
+    'Samouslužna autopraonica u industrijskoj zoni u Gradačcu. Tri boksa, topla voda i osmozna voda. 1 KM za 100 sekundi, otvoreno 0 do 24h.',
   keywords: [
     'autopraonica Gradačac',
     'samouslužna praonica Gradačac',
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     siteName: 'Zona Car Wash',
     title: 'Zona Car Wash – Samouslužna autopraonica Gradačac',
     description:
-      'Samouslužna autopraonica u Gradačcu, industrijska zona. Otvoreno 24/7. Operi auto brzo i kvalitetno.',
+      'Samouslužna autopraonica u industrijskoj zoni u Gradačcu. Tri boksa, 1 KM za 100 sekundi, otvoreno 0 do 24h.',
     images: [
       {
         url: '/carwash-exterior.jpg',
@@ -99,7 +99,7 @@ export default function RootLayout({
               '@id': 'https://zonacarwash.ba',
               name: 'Zona Car Wash',
               alternateName: 'Zona Car Wash Gradačac',
-              description: 'Samouslužna autopraonica u Gradačcu, industrijska zona. Otvoreno 24/7. Aktivna pjena, šampon, vosak i osmozna voda.',
+              description: 'Samouslužna autopraonica u industrijskoj zoni u Gradačcu. Tri boksa, otvoreno 0 do 24h. Aktivna pjena, topli šampon, osmozna voda i vosak.',
               url: 'https://zonacarwash.ba',
               email: 'info@zonacarwash.ba',
               address: {
@@ -112,8 +112,8 @@ export default function RootLayout({
               },
               geo: {
                 '@type': 'GeoCoordinates',
-                latitude: 44.8817,
-                longitude: 18.4272,
+                latitude: 44.9049,
+                longitude: 18.4345,
               },
               areaServed: {
                 '@type': 'City',

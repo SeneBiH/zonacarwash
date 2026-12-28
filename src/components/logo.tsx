@@ -14,7 +14,7 @@ export function Logo({
       href="/"
       onClick={onNavigate}
       className={cn('group flex items-center gap-2.5', className)}
-      aria-label="Zona Car Wash – početna"
+      aria-label="Zona Car Wash, početna"
     >
       <Image
         src="/logo.png"

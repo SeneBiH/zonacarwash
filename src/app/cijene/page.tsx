@@ -1,39 +1,31 @@
 import type { Metadata } from 'next'
-import { Coins, Gift, Timer } from 'lucide-react'
+import { Gift } from 'lucide-react'
 import { PageHero } from '@/components/page-hero'
 import { SectionHeading } from '@/components/section-heading'
 import { CtaBanner } from '@/components/cta-banner'
-import { PROGRAMS, PRICE_PER_MINUTE, PRICE_UNIT } from '@/lib/data'
+import { COINS, PROGRAMS, PRICE_PER_MINUTE, PRICE_UNIT, VACUUM_PRICES } from '@/lib/data'
 
 export const metadata: Metadata = {
   title: 'Cijene',
   description:
-    'Cijena po 100 sekundi, dostupni programi i načini plaćanja u samouslužnoj autopraonici Zona Car Wash Gradačac.',
+    '1 KM za 100 sekundi pranja, svi programi u istoj cijeni. Cijene usisivača i kovanice koje aparat prima.',
   openGraph: {
     title: 'Cijene | Zona Car Wash Gradačac',
-    description: 'Cijena po 100 sekundi, dostupni programi i načini plaćanja. Samouslužna autopraonica u Gradačcu.',
+    description: '1 KM za 100 sekundi pranja, svi programi u istoj cijeni. Cijene usisivača i kovanice.',
   },
 }
-
-const PAYMENTS = [
-  { icon: Coins, label: 'Kovanice' },
-]
 
 export default function CijenePage() {
   return (
     <>
       <PageHero
-        eyebrow="Cijene"
-        title="Jednostavno i pošteno"
-        description="Plaćaš samo vrijeme koje koristiš. Bez skrivenih troškova, bez pretplate – dođi, operi i idi."
+        title="Cijene"
+        description="Plaćaš vrijeme koje koristiš. Svi programi su u istoj cijeni."
       />
 
       <section className="px-4 py-16 sm:px-6 md:py-20">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-col items-center gap-6 rounded-3xl border border-primary/30 bg-primary/5 px-6 py-12 text-center">
-            <span className="grid size-14 place-items-center rounded-2xl bg-primary text-primary-foreground">
-              <Timer className="size-7" />
-            </span>
             <p className="text-sm font-semibold uppercase tracking-widest text-primary">
               Cijena po 100 sekundi
             </p>
@@ -45,8 +37,8 @@ export default function CijenePage() {
               </span>
             </p>
             <p className="max-w-md text-pretty leading-relaxed text-muted-foreground">
-              Svi programi su uključeni u istu cijenu. Ti biraš koliko
-              dugo ćeš prati i koje programe ćeš koristiti.
+              Programe mijenjaš kad hoćeš, a vrijeme teče isto. Kad istekne,
+              ubaci još kovanica i nastavi.
             </p>
           </div>
         </div>
@@ -55,22 +47,15 @@ export default function CijenePage() {
       <section className="px-4 pb-16 sm:px-6 md:pb-24">
         <div className="mx-auto max-w-6xl">
           <SectionHeading
-            eyebrow="Programi"
-            title="Dostupni programi"
-            description="Kombinuj programe kako želiš – sve po istoj cijeni."
+            title="Programi"
           />
 
           <div className="mt-12 grid gap-5 sm:grid-cols-2">
-            {PROGRAMS.map(({ icon: Icon, name, description, popular }) => (
+            {PROGRAMS.map(({ icon: Icon, name, description }) => (
               <div
                 key={name}
-                className="relative flex flex-col gap-4 rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
+                className="flex flex-col gap-4 rounded-2xl border border-border bg-card p-6"
               >
-                {popular && (
-                  <span className="absolute right-4 top-4 rounded-full bg-primary px-2.5 py-0.5 text-[0.65rem] font-bold uppercase tracking-wider text-primary-foreground">
-                    Popularno
-                  </span>
-                )}
                 <div className="grid size-12 place-items-center rounded-xl bg-primary/10 text-primary">
                   <Icon className="size-6" />
                 </div>
@@ -88,22 +73,26 @@ export default function CijenePage() {
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
-              Načini plaćanja
+              Usisivači
             </h2>
             <p className="mt-3 leading-relaxed text-muted-foreground">
-              Automat prima kovanice.
+              Imamo dva usisivača. Plaćaju se posebno, na samom usisivaču.
             </p>
-            <ul className="mt-6 grid gap-3 sm:grid-cols-3">
-              {PAYMENTS.map(({ icon: Icon, label }) => (
-                <li
-                  key={label}
-                  className="flex flex-col items-center gap-2 rounded-2xl border border-border bg-card p-5 text-center"
-                >
-                  <Icon className="size-6 text-primary" />
-                  <span className="text-sm font-medium">{label}</span>
-                </li>
+            <dl className="mt-6 divide-y divide-border border-y border-border">
+              {VACUUM_PRICES.map(({ price, time }) => (
+                <div key={price} className="flex justify-between gap-6 py-3">
+                  <dt className="font-semibold">{price}</dt>
+                  <dd className="text-muted-foreground">{time}</dd>
+                </div>
               ))}
-            </ul>
+            </dl>
+
+            <h2 className="mt-12 text-2xl font-extrabold tracking-tight sm:text-3xl">
+              Plaćanje
+            </h2>
+            <p className="mt-3 leading-relaxed text-muted-foreground">
+              Aparat u boksu prima kovanice od {COINS}.
+            </p>
           </div>
 
           <div className="flex flex-col justify-center rounded-3xl border border-dashed border-primary/40 bg-primary/5 p-8">
@@ -117,8 +106,8 @@ export default function CijenePage() {
             </div>
             <h3 className="mt-5 text-xl font-bold">Program lojalnosti</h3>
             <p className="mt-2 leading-relaxed text-muted-foreground">
-              Uskoro nagrađujemo naše vjerne korisnike – svako pranje te
-              približava besplatnom pranju. Prati nas za novosti.
+              Spremamo nagrade za stalne mušterije. Prati nas na Instagramu ili
+              Facebooku za novosti.
             </p>
           </div>
         </div>
