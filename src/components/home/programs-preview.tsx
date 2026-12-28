@@ -10,8 +10,8 @@ export function ProgramsPreview() {
       <div className="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
         <div className="relative order-last aspect-[4/3] overflow-hidden rounded-3xl lg:order-first">
           <Image
-            src="/carwash-exterior.jpg"
-            alt="Aktivna pjena na automobilu"
+            src="/galerija/boksovi-noc.jpg"
+            alt="Osvijetljeni boksovi za pranje u autopraonici Zona Car Wash"
             fill
             className="object-cover"
           />

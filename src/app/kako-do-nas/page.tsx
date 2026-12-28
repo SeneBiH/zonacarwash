@@ -20,6 +20,13 @@ export const metadata: Metadata = {
 const MAPS_URL = 'https://maps.app.goo.gl/X25isoMTMhge2ise8'
 const MAP_EMBED = 'https://www.google.com/maps?cid=8616730472740420195&output=embed'
 
+const PHOTOS = [
+  { src: '/galerija/praonica-noc.jpg', alt: 'Autopraonica Zona Car Wash noću, pogled sa ulaza' },
+  { src: '/carwash-exterior.jpg', alt: 'Autopraonica Zona Car Wash po danu, tri boksa za pranje' },
+  { src: '/galerija/boksovi-noc.jpg', alt: 'Osvijetljeni boksovi za pranje u autopraonici Zona Car Wash' },
+  { src: '/galerija/usisivac.jpg', alt: 'Usisivač u autopraonici Zona Car Wash', position: 'object-bottom' },
+]
+
 export default function KakoDoNasPage() {
   return (
     <>
@@ -84,23 +91,30 @@ export default function KakoDoNasPage() {
             title="Ovako izgleda naša praonica"
             description="Da nas lakše prepoznaš kada dođeš."
           />
-          <div className="mt-12 grid gap-5 sm:grid-cols-2">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src="/carwash-exterior.jpg"
-                alt="Vanjski izgled autopraonice Zona Car Wash"
-                fill
-                className="object-cover"
-              />
-            </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-              <Image
-                src="/carwash-exterior.jpg"
-                alt="Boks za pranje u autopraonici Zona Car Wash"
-                fill
-                className="object-cover"
-              />
-            </div>
+          <div className="mt-12 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+            <video
+              className="col-span-2 mx-auto aspect-[9/16] w-full max-w-sm rounded-2xl bg-black object-cover lg:col-span-1 lg:row-span-2 lg:max-w-none"
+              src="/galerija/zona-car-wash.mp4"
+              poster="/galerija/video-poster.jpg"
+              aria-label="Video autopraonice Zona Car Wash"
+              controls
+              playsInline
+              preload="none"
+            />
+            {PHOTOS.map(({ src, alt, position }) => (
+              <div
+                key={src}
+                className="relative aspect-square overflow-hidden rounded-2xl lg:aspect-auto"
+              >
+                <Image
+                  src={src}
+                  alt={alt}
+                  fill
+                  sizes="(min-width: 1152px) 370px, (min-width: 1024px) 33vw, 50vw"
+                  className={`object-cover ${position ?? ''}`}
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>

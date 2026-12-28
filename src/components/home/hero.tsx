@@ -7,7 +7,7 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden">
       <Image
-        src="/carwash-exterior.jpg"
+        src="/galerija/praonica-noc.jpg"
         alt="Zona Car Wash – pranje automobila"
         fill
         priority
