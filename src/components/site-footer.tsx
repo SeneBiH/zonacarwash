@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Clock, Mail, MapPin } from 'lucide-react'
 import { FacebookIcon, InstagramIcon } from '@/components/social-icons'
 import { Logo } from '@/components/logo'
+import { CurrentYear } from '@/components/current-year'
 import { NAV_LINKS, CONTACT } from '@/lib/nav'
 
 export function SiteFooter() {
@@ -83,7 +84,7 @@ export function SiteFooter() {
 
       <div className="border-t border-secondary-foreground/10">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-secondary-foreground/60 sm:flex-row sm:px-6">
-          <p>© {new Date().getFullYear()} Zona Car Wash. Sva prava zadržana.</p>
+          <p>© <CurrentYear /> Zona Car Wash. Sva prava zadržana.</p>
         </div>
       </div>
     </footer>
